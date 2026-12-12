@@ -56,7 +56,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=1
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -67,7 +67,7 @@ GenerateClassCluster=0
 DocumentUniqueId=YCVVDVOW
 
 [Document2]
-DocumentPath=Sheet1.SchDoc
+DocumentPath=MOSFET+IGBT-Controller.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -84,6 +84,23 @@ GenerateClassCluster=0
 DocumentUniqueId=NAAXMYRZ
 
 [Document3]
+DocumentPath=SCR-Controller.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=2
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=MCZQYHQG
+
+[Document4]
 DocumentPath=PCB.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -100,7 +117,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=YLLCGQJL
 
-[Document4]
+[Document5]
 DocumentPath=12-Channel-Laboratory-Power-Semiconductor-Controller.BomDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -117,7 +134,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document5]
+[Document6]
 DocumentPath=12-Channel-Laboratory-Power-Semiconductor-Controller.OutJob
 AnnotationEnabled=1
 AnnotateStartValue=1
