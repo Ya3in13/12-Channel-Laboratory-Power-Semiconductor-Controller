@@ -16,7 +16,7 @@ The system consists of two independent control sections:
 - Configurable phase shift and dead time
 - SCR firing angle control from 0° to 180°
 - Zero-crossing detection (ZCD) for synchronization
-- 20×4 character LCD-based user interface with dedicated control buttons
+- 20×2 character LCD-based user interface with dedicated control buttons
 - Preset profile storage and management
 - Hardware emergency stop and output protection
 - STM32-based embedded control architecture
@@ -30,26 +30,27 @@ The device can be used to generate control signals for designing, implementing, 
 - DC-DC Buck Converter
 - DC-DC Boost Converter
 - DC-DC Buck-Boost Converter
-- Interleaved DC-DC Converter
-- One-, Two-, and Four-Quadrant Choppers
+- Interleaved Buck DC-DC Converter
+- DC-DC Ćuk Converter
+- DC-DC SEPIC Converter
+- DC-DC Zeta Converter
+- DC-DC Flyback Converter
+- DC-DC Forward Converter
+- DC-DC Push-Pull Converter
 - Half-Bridge Converter
 - Full-Bridge Converter
 - Single-Phase SPWM Inverter
 - Three-Phase SPWM Inverter
-- Synchronous Rectifier
-- Multilevel Converter Topologies, subject to channel and switching requirements
 
 **SCR-Based Circuits**
 
 - Single-Phase Half-Wave Controlled Rectifier
 - Single-Phase Full-Wave Controlled Rectifier
-- Single-Phase Fully Controlled Bridge Rectifier
+- Single-Phase Semi-Controlled Bridge Rectifier with 2 Diodes and 2 Thyristors
 - Three-Phase Half-Wave Controlled Rectifier
-- Three-Phase Fully Controlled Bridge Rectifier
+- Three-Phase Full-Wave Controlled Rectifier
 - Single-Phase AC Voltage Controller
 - Three-Phase AC Voltage Controller
-- Resistive and Inductive Load Power Control Circuits
-- Thyristor-Based AC-DC Converters
 
 ## Project Objective
 
