@@ -106,7 +106,7 @@ GenerateClassCluster=0
 DocumentUniqueId=MCZQYHQG
 
 [Document4]
-DocumentPath=PCB.PcbDoc
+DocumentPath=main.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -123,6 +123,23 @@ GenerateClassCluster=0
 DocumentUniqueId=YLLCGQJL
 
 [Document5]
+DocumentPath=Panel.PcbDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=SEUIDJIB
+
+[Document6]
 DocumentPath=12-Channel-Laboratory-Power-Semiconductor-Controller.BomDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -139,7 +156,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document6]
+[Document7]
 DocumentPath=12-Channel-Laboratory-Power-Semiconductor-Controller.OutJob
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -155,6 +172,10 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
+
+[GeneratedDocument1]
+DocumentPath=Project Outputs for 12-Channel-Laboratory-Power-Semiconductor-Controller\Design Rule Check - main.html
+DItemRevisionGUID=
 
 [Configuration1]
 Name=Sources
